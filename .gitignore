@@ -1,0 +1,4 @@
+.DS_Store
+*.html
+data/test/*.jpg
+data/training/*.jpg
